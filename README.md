@@ -2,9 +2,9 @@
 
 # Mugetsu+
 
-**AdventureQuest Worlds em português do Brasil**
+**Launcher independente para AdventureQuest Worlds**
 
-Wiki, guias de batalha e tradução local do chat dentro do jogo.
+Consulte a Wiki, acompanhe seus objetivos e traduza o chat sem sair do jogo.
 
 **Windows x64**　·　**DirectX 12 / Vulkan**　·　**Código aberto**
 
@@ -115,6 +115,8 @@ rustup toolchain install $env:RUSTUP_TOOLCHAIN --profile minimal
 O script baixa a revisão do Ruffle fixada em `source/RUFFLE_COMMIT`, aplica os patches e monta a distribuição em `source/build/out`. Use `-PrepareOnly` para preparar os fontes ou `-NoPgo` para compilar sem o perfil de otimização. A pasta `source/build` contém arquivos gerados.
 
 ## Créditos e licença
+
+**Mugetsu+** desenvolvido por [Mateusstkr](https://github.com/Mateusstkr) com assistência do **OpenAI Codex** na programação, nos testes e na documentação.
 
 Projeto independente, sem vínculo oficial com a Artix Entertainment. Consulte os [termos da Artix](https://www.artix.com/policy-terms) antes de usar um cliente modificado.
 
