@@ -1,0 +1,65 @@
+diff --git a/desktop/Cargo.toml b/desktop/Cargo.toml
+--- a/desktop/Cargo.toml
++++ b/desktop/Cargo.toml
+@@ -11,6 +11,8 @@
+ workspace = true
+ 
+ [dependencies]
++sha2 = { workspace = true }
++zip = { workspace = true, features = ["deflate"] }
+ clap = { workspace = true }
+ # AQW build: per-thread heaps instead of the contended Windows process heap.
+ mimalloc = { version = "0.1", default-features = false }
+diff --git a/Cargo.lock b/Cargo.lock
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -4909,6 +4909,7 @@
+  "ruffle_video_software",
+  "rustc-demangle",
+  "serde_json",
++ "sha2",
+  "sys-locale",
+  "thiserror 2.0.21",
+  "tokio",
+@@ -4930,6 +4931,7 @@
+  "windows-sys 0.61.2",
+  "winit",
+  "winresource",
++ "zip",
+ ]
+ 
+ [[package]]
+diff --git a/desktop/src/main.rs b/desktop/src/main.rs
+--- a/desktop/src/main.rs
++++ b/desktop/src/main.rs
+@@ -14,6 +14,8 @@
+ mod graphics_reset;
+ mod gui;
+ mod heap_census;
++#[cfg(windows)]
++mod installer;
+ mod log;
+ mod memory_split;
+ mod mugetsu;
+@@ -455,6 +457,10 @@
+     };
+ 
+     subscriber.init();
++    #[cfg(windows)]
++    if mugetsu::plays_aqw() {
++        installer::start();
++    }
+ 
+     tracing::info!("Mugetsu+ {} (Ruffle {RUFFLE_VERSION})", mugetsu::VERSION);
+     if mugetsu::BOSS_TEST {
+diff --git a/core/src/lib.rs b/core/src/lib.rs
+--- a/core/src/lib.rs
++++ b/core/src/lib.rs
+@@ -7,6 +7,7 @@
+ 
+ #[macro_use]
+ mod display_object;
++pub mod translator_path;
+ pub use display_object::{StageAlign, StageDisplayState, StageScaleMode};
+ /// AQW build: frees GPU geometry of shapes not drawn for a while (when GPU memory is low).
+ pub use tessellation_cache::evict_unused as evict_unused_shapes;

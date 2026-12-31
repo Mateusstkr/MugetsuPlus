@@ -1,0 +1,36 @@
+
+/* Fit the embedded Wiki without clipping menus or shrinking text to fit wide tables. */
+@media (max-width: 1120px) {
+    html body #header { width: 100%; left: 0; right: auto; margin: 0; height: auto; padding: 140px 0 0; }
+    html body #login-status, html body #search-top-box { right: 12px; }
+    html body #top-bar > div > ul, html body #top-bar > div > ul > li,
+    html body #top-bar > div > ul > li > a { height: 27px !important; line-height: 27px !important; }
+    html body #top-bar li:not(:hover):not(.sfhover):not(:focus-within) > ul { display: none; }
+    html body #top-bar > div > ul > li { position: relative; }
+    html body #top-bar > div > ul > li > ul { top: 100%; margin-top: 0; }
+    html body #top-bar > div:nth-child(-n+4) > ul > li > ul { left: auto; right: 0; }
+    html body #top-bar {
+        position: relative; inset: auto; display: flex; flex-flow: row-reverse wrap;
+        justify-content: center; width: 100%; height: auto; background: #24151b;
+    }
+    html body #top-bar > div > ul > li > a { width: auto; padding: 0 9px; white-space: nowrap; }
+    html body #content-wrap { display: flex; flex-direction: column; margin-top: 14px; }
+    html body #side-bar { order: 2; float: none; width: auto; margin: 12px; }
+    html body #main-content { margin: 0; padding: 0 14px; min-width: 0; overflow-wrap: anywhere; }
+    html body #page-content img { max-width: 100%; height: auto; }
+    html body #page-content :is(.flex-container,.info-cell,.buttons-container,.yui-content) {
+        box-sizing: border-box; max-width: 100%; min-width: 0;
+    }
+    html body #page-content .flex-container { flex-wrap: wrap; }
+    html body #main-content #page-content { margin-inline: 0; }
+    html body #page-content .flex-container > * { min-width: 0; max-width: 100%; box-sizing: border-box; }
+    html body #page-content .welcome-buttons { display: flex; flex-wrap: wrap; justify-content: center; }
+    html body #page-content table.wiki-content-table { display: block; max-width: 100%; overflow-x: auto; }
+}
+@media (max-width: 620px) {
+    html body #page-content .flex-container .cell-share { flex: 1 1 100%; width: 100%; }
+    html body #page-content .category-list { padding-inline: 0; }
+    html body #page-content .category-list li, html body #page-content .category-list a {
+        max-width: 100%; box-sizing: border-box;
+    }
+}
