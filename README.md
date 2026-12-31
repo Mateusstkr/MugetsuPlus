@@ -21,11 +21,19 @@ O **Mugetsu+** é uma versão independente do [Mugetsu](https://github.com/muget
 
 ## Instalação
 
+> [!IMPORTANT]
+> Use **Windows 10 ou 11 de 64 bits**, conexão com a internet e placa de vídeo compatível com **DirectX 12 ou Vulkan**. Para a Wiki, a Char Page e o calendário, instale o [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download) se ainda não estiver instalado. Escolha **Evergreen Bootstrapper** ou **Evergreen Standalone Installer x64**.
+
+| Componente | O que fazer |
+| :--- | :--- |
+| Memória | Mínimo de 8 GB de RAM e 2 GB de memória de vídeo com qualidade baixa. Recomendado a partir de 16 GB e 4 GB, respectivamente. |
+| Driver de vídeo | Se necessário, atualize pelo fabricante da sua placa — [NVIDIA](https://www.nvidia.com/en-us/drivers/), [AMD](https://www.amd.com/en/support/download/drivers.html) ou [Intel](https://www.intel.com/content/www/us/en/download-center/home.html). |
+| Tradutor | Reserve cerca de 1,5 GB. O launcher instala automaticamente o Python, os modelos e os componentes do Visual C++ usados pelo tradutor. |
+| Ferramentas de desenvolvimento | Git, Rust, Java e Visual Studio são usados apenas para compilar o projeto. |
+
 1. Em [**Releases**](https://github.com/Mateusstkr/MugetsuPlus/releases/latest), baixe `Mugetsu+.zip`.
 2. Extraia a pasta inteira. Mantenha a pasta `Core` ao lado de `Mugetsu+.exe`.
 3. Abra **Mugetsu+.exe**. No primeiro uso, o tradutor baixa os componentes em segundo plano. Você pode jogar durante a instalação.
-
-Para abrir a Wiki e outros sites dentro do launcher, o Windows precisa do [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Use a versão Evergreen.
 
 ## O que o Mugetsu+ adiciona
 
@@ -53,7 +61,7 @@ O menu de **clique direito no jogo** foi traduzido. Nele você encontra os contr
 
 ## Privacidade e conta
 
-**O Mugetsu+ não exige uma conta própria.** Nas integrações revisadas, não identificamos envio de senhas, cookies, inventário ou mensagens aos mantenedores do Mugetsu+ ou do Mugetsu original. A telemetria opcional da Wiki Enhanced está desativada nesta distribuição.
+**O Mugetsu+ não exige uma conta própria.** Nas integrações revisadas, não identificamos envio de senhas, cookies, inventário ou mensagens aos mantenedores do Mugetsu+ ou do Mugetsu original. A telemetria opcional da Wiki Enhanced está desativada nesta distribuição. Isso impede o envio de estatísticas de uso. A sincronização de itens continua habilitada e usa a sessão da Artix.
 
 | Recurso | No seu computador | Quando usa a internet |
 | :--- | :--- | :--- |
