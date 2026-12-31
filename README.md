@@ -59,6 +59,17 @@ O tradutor funciona no chat padrão e no minimalista. **Clique esquerdo** liga o
 
 O menu de **clique direito no jogo** foi traduzido. Nele você encontra os controles do Mugetsu para API gráfica, FPS, memória e interpolação de quadros. O Mugetsu+ também ajusta o volume das músicas de mapas para respeitar a configuração de música sem silenciar os efeitos sonoros.
 
+## O launcher joga por mim?
+
+**Não.** Você controla o personagem, escolhe as habilidades e decide quando enviar mensagens. As ferramentas adicionadas não incluem bot de combate, farm automático, entrada automática em servidores ou entrega automática de missões.
+
+- **Objetivos** consulta dados do personagem já disponíveis no jogo. O [painel](https://github.com/Mateusstkr/MugetsuPlus/blob/main/source/Core/Dailies/DailyPanel.as) não injeta pacotes para aceitar ou concluir missões.
+- **Ultras, atributos e encantamentos** apresentam informações para orientar suas escolhas. As ações em combate ficam com você.
+- **Tradutor** processa o texto localmente. Quando você envia uma mensagem, ela segue pelo chat do jogo.
+- **Wiki** usa requisições web para consultar páginas e sincronizar o inventário com a Artix. O jogo também precisa de comunicação com os servidores para funcionar.
+
+A ausência de automação de combate não garante aprovação pela Artix. Consulte a [seção 6.2 dos termos de uso](https://www.artix.com/policy-terms) antes de decidir usar o launcher.
+
 ## Privacidade e conta
 
 **O Mugetsu+ não exige uma conta própria.** Nas integrações revisadas, não identificamos envio de senhas, cookies, inventário ou mensagens aos mantenedores do Mugetsu+ ou do Mugetsu original. A telemetria opcional da Wiki Enhanced está desativada nesta distribuição. Isso impede o envio de estatísticas de uso. A sincronização de itens continua habilitada e usa a sessão da Artix.
